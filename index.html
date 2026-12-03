@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSync Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Back to Portfolio Button -->
+    <a href="https://connect-bishmoy.github.io/" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Portfolio
+    </a>
+
+    <div class="dashboard">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-house-chimney"></i>
+                <h2>SmartSync</h2>
+            </div>
+            
+            <nav class="menu">
+                <a href="#" class="active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="#"><i class="fa-solid fa-shield-halved"></i> Security <span class="badge">On</span></a>
+                <a href="#"><i class="fa-solid fa-temperature-half"></i> Temperature</a>
+                <a href="#"><i class="fa-solid fa-lightbulb"></i> Lighting <span class="percent">60%</span></a>
+                <a href="#"><i class="fa-solid fa-headset"></i> Support</a>
+                <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+            </nav>
+
+            <!-- Mini Media Player -->
+            <div class="media-player">
+                <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?q=80&w=200&auto=format&fit=crop" alt="Cover">
+                <div class="media-info">
+                    <h4>Land of Snows</h4>
+                    <p>Speaker</p>
+                    <div class="controls">
+                        <i class="fa-solid fa-backward-step"></i>
+                        <i class="fa-solid fa-play"></i>
+                        <i class="fa-solid fa-forward-step"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="app-settings">
+                <p>App Settings</p>
+                <div class="theme-toggle">
+                    <!-- Theme Buttons with IDs -->
+                    <button id="white-btn" class="active">White</button>
+                    <button id="dark-btn">Dark</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search for device">
+                </div>
+                <div class="header-icons">
+                    <i class="fa-regular fa-bell"></i>
+                    <div class="profile">
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        <div class="avatar">DS</div>
+                    </div>
+                </div>
+            </header>
+
+            <h3 class="greeting">Bishmoy's Home <i class="fa-solid fa-pen"></i></h3>
+
+            <div class="grid-container">
+                <!-- LEFT COLUMN -->
+                <div class="left-column">
+                    <!-- Toggle Cards -->
+                    <div class="toggle-grid">
+                        <!-- CCTV Card -->
+                        <div class="toggle-card">
+                            <div class="card-top">
+                                <div class="icon-bg"><i class="fa-solid fa-video"></i></div>
+                                <label class="switch">
+                                    <input type="checkbox" checked id="cctv-toggle">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <h4>CCTV</h4>
+                            <p>3 Devices</p>
+                        </div>
+                        <!-- Security Card -->
+                        <div class="toggle-card">
+                            <div class="card-top">
+                                <div class="icon-bg"><i class="fa-solid fa-shield"></i></div>
+                                <label class="switch">
+                                    <input type="checkbox" checked id="security-toggle">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <h4>Security</h4>
+                            <p>5 Rooms</p>
+                        </div>
+                        <!-- Lighting Card -->
+                        <div class="toggle-card">
+                            <div class="card-top">
+                                <div class="icon-bg"><i class="fa-solid fa-sun"></i></div>
+                                <label class="switch">
+                                    <input type="checkbox" checked id="light-toggle">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <h4>Lighting</h4>
+                            <p>5 Devices</p>
+                        </div>
+                        <!-- Wi-Fi Card -->
+                        <div class="toggle-card">
+                            <div class="card-top">
+                                <div class="icon-bg"><i class="fa-solid fa-wifi"></i></div>
+                                <label class="switch">
+                                    <input type="checkbox" id="wifi-toggle">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            <h4>Wi-Fi</h4>
+                            <p>5G Network</p>
+                        </div>
+                    </div>
+
+                    <!-- Thermostat Card -->
+                    <div class="thermostat-card">
+                        <div class="card-top">
+                            <div>
+                                <h4>Thermostat Controller</h4>
+                                <p>Living Room</p>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <div class="temp-display">
+                            <h1>24°C</h1>
+                            <p>Room Temp.</p>
+                        </div>
+                        <div class="temp-controls">
+                            <div class="t-btn"><i class="fa-solid fa-snowflake"></i><p>Mode</p></div>
+                            <div class="t-btn"><i class="fa-solid fa-droplet"></i><p>Humidity</p></div>
+                            <div class="t-btn"><i class="fa-solid fa-fan"></i><p>Fan</p></div>
+                            <div class="t-btn"><i class="fa-solid fa-clock"></i><p>Timer</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT COLUMN -->
+                <div class="right-column">
+                    <!-- Camera Feed -->
+                    <div class="camera-feed" id="camera-feed">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=800&auto=format&fit=crop" alt="Living Room">
+                        <div class="camera-overlay">
+                            <div class="rooms">
+                                <button class="active">Living Room</button>
+                                <button>Kitchen</button>
+                                <button>Bed Room</button>
+                            </div>
+                            <div class="feed-badges">
+                                <span class="live"><i class="fa-solid fa-circle"></i> Live</span>
+                                <span>4K Resolution</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Access -->
+                    <div class="quick-access">
+                        <div class="qa-header">
+                            <h4>Quick Access</h4>
+                            <button class="add-btn">+ Add Device</button>
+                        </div>
+                        <div class="device-list">
+                            <div class="device-item">
+                                <div class="device-info">
+                                    <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?q=80&w=100&auto=format&fit=crop" alt="Lamp">
+                                    <div>
+                                        <h4>Smart Lamp</h4>
+                                        <p>Samsung</p>
+                                    </div>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" checked>
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                            
+                            <div class="device-item">
+                                <div class="device-info">
+                                    <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?q=80&w=100&auto=format&fit=crop" alt="Purifier">
+                                    <div>
+                                        <h4>Air Purifier</h4>
+                                        <p>Samsung</p>
+                                    </div>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox">
+                                    <span class="slider round"></span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
